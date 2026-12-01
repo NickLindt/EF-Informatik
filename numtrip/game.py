@@ -23,8 +23,15 @@ def koordinaten_eingabe():
     eingabe1 = int(input("Gib die X-Koordinate ein (1-5):"))
     eingabe2 = int(input("Gib die Y-Koordinate ein (1-5):"))
     return [eingabe1 - 1, eingabe2 - 1]
+
 x, y = koordinaten_eingabe()
-
 board[y][x] = ' '
-
 spielfeld_anzeigen()
+
+def play():
+    while True:
+        spielfeld_anzeigen()
+        x, y = koordinaten_eingabe()
+        board[y][x] = ' '
+        
+play()
